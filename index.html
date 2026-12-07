@@ -131,6 +131,9 @@
   .steps3 .card{position:relative;padding-top:28px}
   .steps3 .card::before{counter-increment:s;content:counter(s);position:absolute;top:-16px;left:24px;width:36px;height:36px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 10px rgba(229,81,26,.35)}
 
+  /* PRICING */
+  .price-note{color:var(--muted);font-size:14.5px;margin-top:14px}
+
   /* FAQ */
   details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
   summary{cursor:pointer;padding:18px 22px;font-weight:700;list-style:none;position:relative}
@@ -158,6 +161,7 @@
     <a href="#roles">Роли</a>
     <a href="#transparency">Прозрачность</a>
     <a href="#privacy">Приватность</a>
+    <a href="#pricing">Стоимость</a>
     <a href="#faq">Вопросы</a>
     <a href="tg://resolve?domain=dimami_photo" style="color:var(--accent)">Написать нам</a>
   </div>
@@ -297,12 +301,34 @@
   <div class="grid3 steps3" style="margin-top:16px">
     <div class="card"><h3 style="margin-bottom:8px">Напишите нам</h3><p style="color:var(--muted)">Договариваемся о месячном пилоте: настраиваем ваш посёлок бесплатно и без обязательств.</p></div>
     <div class="card"><h3 style="margin-bottom:8px">Получаете своего бота</h3><p style="color:var(--muted)">Отдельная копия с вашими улицами, участками и сборами. Имя и аватар — ваши.</p></div>
-    <div class="card"><h3 style="margin-bottom:8px">Живёте с ботом месяц</h3><p style="color:var(--muted)">Понравилось — оплачиваете год и больше не вспоминаете. Не понравилось — расходимся без обязательств.</p></div>
+    <div class="card"><h3 style="margin-bottom:8px">Живёте с ботом месяц</h3><p style="color:var(--muted)">Понравилось — остаётесь: запуск и цены — в разделе «Стоимость». Не понравилось — расходимся без обязательств.</p></div>
   </div>
   <div class="grid2" style="margin-top:28px">
     <figure><img src="11-bot-preview.jpeg" alt="Бот в Telegram" loading="lazy" style="width:100%;border-radius:16px;border:3px solid var(--accent);box-shadow:0 10px 26px rgba(229,81,26,.15)"><figcaption style="margin-top:10px;font-weight:600">Так бот выглядит в Telegram: «Запустить бота» — и поехали</figcaption></figure>
     <figure><img src="10-start-flow.jpeg" alt="Старт бота: номер участка" loading="lazy" style="width:100%;border-radius:16px;border:3px solid var(--accent);box-shadow:0 10px 26px rgba(229,81,26,.15)"><figcaption style="margin-top:10px;font-weight:600">Старт: бот спрашивает номер участка — и вы уже внутри</figcaption></figure>
   </div>
+</div></section>
+
+<section class="alt" id="pricing"><div class="wrap">
+  <h2>Сколько стоит</h2>
+  <p class="sub">Месяц пилота — бесплатно. Дальше цена зависит от числа участков. Запуск платится один раз — и в него уже входит первый год сопровождения: настройка улиц, участков и сборов. Со второго года — только сопровождение, оно заметно дешевле.</p>
+  <div class="card" style="overflow-x:auto">
+    <table style="width:100%;border-collapse:collapse;font-size:16.5px">
+      <thead><tr style="text-align:left">
+        <th style="padding:10px 12px;border-bottom:2px solid var(--line);color:var(--muted);font-size:14px;font-weight:700">Участков</th>
+        <th style="padding:10px 12px;border-bottom:2px solid var(--line);color:var(--muted);font-size:14px;font-weight:700">Запуск (разово)</th>
+        <th style="padding:10px 12px;border-bottom:2px solid var(--line);color:var(--muted);font-size:14px;font-weight:700">Со второго года</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:10px 12px;border-bottom:1px dashed var(--line);font-weight:700">до 30</td><td style="padding:10px 12px;border-bottom:1px dashed var(--line)">15 000 ₽</td><td style="padding:10px 12px;border-bottom:1px dashed var(--line)">6 000 ₽/год</td></tr>
+        <tr><td style="padding:10px 12px;border-bottom:1px dashed var(--line);font-weight:700">31–80</td><td style="padding:10px 12px;border-bottom:1px dashed var(--line)">25 000 ₽</td><td style="padding:10px 12px;border-bottom:1px dashed var(--line)">7 000 ₽/год</td></tr>
+        <tr><td style="padding:10px 12px;border-bottom:1px dashed var(--line);font-weight:700">81–120</td><td style="padding:10px 12px;border-bottom:1px dashed var(--line)">35 000 ₽</td><td style="padding:10px 12px;border-bottom:1px dashed var(--line)">8 000 ₽/год</td></tr>
+        <tr><td style="padding:10px 12px;border-bottom:1px dashed var(--line);font-weight:700">121–200</td><td style="padding:10px 12px;border-bottom:1px dashed var(--line)">45 000 ₽</td><td style="padding:10px 12px;border-bottom:1px dashed var(--line)">9 000 ₽/год</td></tr>
+        <tr><td style="padding:10px 12px;font-weight:700">201 и больше</td><td colspan="2" style="padding:10px 12px">индивидуально — <a href="tg://resolve?domain=dimami_photo" style="color:var(--accent);font-weight:700">напишите нам</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="price-note">Первый год сопровождения уже входит в запуск: напоминание о продлении придёт от бота автоматически — мы не исчезаем, мы возвращаемся.</p>
 </div></section>
 
 <section id="faq"><div class="wrap">
@@ -311,7 +337,7 @@
     <details><summary>Нужно что-то устанавливать?</summary><div>Нет. Всё работает внутри Telegram, который уже есть у каждого соседа. Это как бухгалтерская программа для СНТ, только без установки: ни приложений, ни паролей, ни обучения.</div></details>
     <details><summary>Вы зарегистрированный оператор персональных данных?</summary><div>Да. Мы включены в реестр операторов персональных данных Роскомнадзора (регистрационный номер 77-26-580272), запись публична и проверяется на сайте ведомства. Обработка ведётся на сервере на территории России, согласие вы даёте при регистрации в боте, отозвать можно командой /deluser в любой момент.</div></details>
     <details><summary>А если казначей солжёт в отчёте?</summary><div>В этом и смысл бота: отчёты идут в общий чат и защищены хэш-подписью. Тихо исправить цифры задним числом не получится — расхождение увидят все.</div></details>
-    <details><summary>Сколько это стоит?</summary><div>Начинаем с месячного пилота: настраиваем, живёте с ботом месяц, смотрите, удобно ли. Понравилось — оплачиваете год и больше не вспоминаете. Не понравилось — расходимся без обязательств. Точные условия обсуждаются индивидуально — напишите нам.</div></details>
+    <details><summary>Сколько это стоит?</summary><div>Месяц пилота — бесплатно, не понравилось — расходимся без обязательств. Дальше — разовый запуск: до 30 участков — 15 000 ₽, 31–80 — 25 000 ₽, 81–120 — 35 000 ₽, 121–200 — 45 000 ₽. В сумму запуска уже входит первый год сопровождения. Со второго года — только сопровождение: 6 000 ₽ в год для посёлка до 30 участков, дальше — 7 000, 8 000 и 9 000 ₽ по тем же группам. Для 201 участка и больше — индивидуально.</div></details>
     <details><summary>У нас не СНТ, а коттеджный посёлок. Подойдёт?</summary><div>Да. Улицы и участки настраиваются под вашу планировку — важно только, чтобы был общий чат в Telegram.</div></details>
     <details><summary>Соседи могут платить наличными?</summary><div>Да. При сдаче взноса вы указываете способ: наличными или безналичными. Казначей получает наличные и подтверждает взнос — в казне он учитывается так же, как перевод.</div></details>
     <details><summary>Бот сам распознаёт сумму из чека?</summary><div>Сейчас — нет, и мы честно об этом говорим: сумму называет сосед при отправке чека, а казначей подтверждает её перед зачислением. Механика защищает от ошибок распознавания и от «опечаток»: двойная проверка вместо слепого доверия.</div></details>
